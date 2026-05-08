@@ -1,0 +1,11 @@
+payment_id,payment_method,payment_status,transaction_date
+1,UPI,Success,2025-05-01
+2,"Credit Card",Success,2025-05-02
+3,Cash,Pending,2025-05-03
+4,"Debit Card",Success,2025-05-04
+5,UPI,Success,2025-05-05
+6,Cash,Success,2025-05-06
+7,"Credit Card",Pending,2025-05-07
+8,UPI,Success,2025-05-08
+9,"Debit Card",Success,2025-05-09
+10,Cash,Success,2025-05-10

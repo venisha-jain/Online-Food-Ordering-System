@@ -1,0 +1,11 @@
+customer_id,customer_name,email,phone,city,signup_date
+1,Amit Shah,amit@gmail.com,9876543210,Ahmedabad,1/10/2025
+2,Riya Patel,riya@gmail.com,9876543211,Surat,1/12/2025
+3,Karan Mehta,karan@gmail.com,9876543212,Vadodara,1/15/2025
+4,Sneha Jain,sneha@gmail.com,9876543213,Rajkot,1/20/2025
+5,Rahul Verma,rahul@gmail.com,9876543214,Ahmedabad,2/1/2025
+6,Pooja Shah,pooja@gmail.com,9876543215,Surat,2/5/2025
+7,Yash Patel,yash@gmail.com,9876543216,Vadodara,2/10/2025
+8,Nidhi Mehta,nidhi@gmail.com,9876543217,Rajkot,2/15/2025
+9,Aryan Joshi,aryan@gmail.com,9876543218,Ahmedabad,3/1/2025
+10,Priya Desai,priya@gmail.com,9876543219,Surat,3/5/2025

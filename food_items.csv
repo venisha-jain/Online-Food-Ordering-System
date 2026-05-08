@@ -1,0 +1,11 @@
+food_id,food_name,category,price,restaurant_id,is_available
+1,"Paneer Pizza",Pizza,250.00,2,1
+2,"Veg Burger","Fast Food",120.00,1,1
+3,Pasta,Italian,180.00,2,1
+4,"Salad Bowl",Healthy,150.00,3,1
+5,"Cheese Sandwich","Fast Food",100.00,4,1
+6,"Masala Dosa","South Indian",140.00,1,1
+7,"Veg Biryani",Indian,220.00,5,1
+8,"Cold Coffee",Beverage,90.00,3,1
+9,"French Fries","Fast Food",110.00,2,1
+10,"Chocolate Shake",Beverage,130.00,4,1

@@ -1,0 +1,10 @@
+delivery_id,order_id,delivery_partner,delivery_status,delivery_time
+1,1,Rahul,Delivered,30
+2,2,Aman,Delivered,40
+3,3,Vikas,Preparing,20
+4,4,Kunal,Delivered,35
+5,5,Ramesh,Delivered,25
+6,7,Akash,Preparing,15
+7,8,Suresh,Delivered,28
+8,9,Manoj,Delivered,32
+9,10,Deep,"On the Way",18
